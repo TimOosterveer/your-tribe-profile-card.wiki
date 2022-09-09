@@ -6,6 +6,6 @@
 
 Hierbij maakt ik mijn eerste schets hoe ik het voor ogen had.
 
-<img src="(https://user-images.githubusercontent.com/62908209/189368743-828f5ce1-2703-448e-9103-6f8e884a8b94.png)>
+<img src="(https://user-images.githubusercontent.com/62908209/189368743-828f5ce1-2703-448e-9103-6f8e884a8b94.png)">
 
 
