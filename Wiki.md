@@ -1,7 +1,0 @@
-* Analyseren
-
-* Ontwerpen
-
-* Bouwen
-
-* Integreren
